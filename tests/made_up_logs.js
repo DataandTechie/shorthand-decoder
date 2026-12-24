@@ -1,0 +1,4 @@
+// Planted problems in made-up logs.   node tests/made_up_logs.js <first seed> <how many logs>
+const D=require('../source/engine.js'),gen=require('./gen.js');let b=+(process.argv[2]||9001),N=+(process.argv[3]||200),mc=0,mt=0,mf=0,dc=0,dt=0,df=0,ms=0,cw=0;
+for(let k=0;k<N;k++){const p=k%2===0,g=gen(b+k,p),l=D.parseLog(g.log),w=D.analyse(l).warnings;ms+=l.messages.length;const M=w.filter(x=>x.type==='mismatch'),d=w.filter(x=>x.type==='drift');mt+=g.truth.mismatch.length;const ok=g.truth.mismatch.filter(t=>M.some(x=>x.i===t.i&&x.field===t.f)).length;mc+=ok;mf+=M.length-ok;let h=0;for(const t of g.truth.drift){dt++;h=d.filter(x=>t.word.includes(x.piece)).length;dc+=h>0}df+=d.length-h;cw+=!p&&w.length>0}
+console.log('made-up logs','mismatch',mc+'/'+mt,'false',mf,'drift',dc+'/'+dt,'false',df,'msgs',ms,'clean logs warned',cw+'/'+N/2);

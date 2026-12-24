@@ -1,0 +1,262 @@
+{
+ "historyOnly": {
+  "weights": {
+   "seen_text": [
+    0.274,
+    0.173,
+    2.259,
+    4.407,
+    0,
+    0
+   ],
+   "seen_number": [
+    0.271,
+    0.112,
+    3.003,
+    0,
+    3.228,
+    -1.743
+   ],
+   "listed_text": [
+    0.389,
+    0.204,
+    1.923,
+    4.599,
+    0,
+    3.027
+   ],
+   "listed_number": [
+    0.172,
+    0.107,
+    2.94,
+    0,
+    3.242,
+    0
+   ]
+  },
+  "dev": 37.7,
+  "test": {
+   "messages": 2884,
+   "teams": 17,
+   "byField": {
+    "template": 60.5,
+    "face": 56.9,
+    "intensity": 82.4,
+    "duration": 90.7
+   },
+   "allFour": 28.9,
+   "allFourTeamMean": 29.4,
+   "shortMessages": {
+    "n": 859,
+    "allFour": 23.5
+   },
+   "teamMinMax": [
+    7.6,
+    50.8
+   ],
+   "threshold": [
+    {
+     "shownWhenAtLeast": 0,
+     "answered": 100,
+     "right": 72.6
+    },
+    {
+     "shownWhenAtLeast": 0.5,
+     "answered": 77.9,
+     "right": 84.2
+    },
+    {
+     "shownWhenAtLeast": 0.8,
+     "answered": 55.5,
+     "right": 95.2
+    },
+    {
+     "shownWhenAtLeast": 0.9,
+     "answered": 45,
+     "right": 98
+    }
+   ],
+   "wholeMessageSure": {
+    "share": 11.5,
+    "right": 82.5
+   },
+   "calibration": [
+    {
+     "said": 17,
+     "right": 0,
+     "n": 23
+    },
+    {
+     "said": 25.5,
+     "right": 18.9,
+     "n": 412
+    },
+    {
+     "said": 35.6,
+     "right": 20.9,
+     "n": 724
+    },
+    {
+     "said": 45.4,
+     "right": 34.4,
+     "n": 1056
+    },
+    {
+     "said": 54.5,
+     "right": 40.8,
+     "n": 981
+    },
+    {
+     "said": 64.6,
+     "right": 54.3,
+     "n": 819
+    },
+    {
+     "said": 75.2,
+     "right": 71.4,
+     "n": 942
+    },
+    {
+     "said": 85.4,
+     "right": 83.5,
+     "n": 1225
+    },
+    {
+     "said": 97,
+     "right": 98,
+     "n": 5354
+    }
+   ]
+  }
+ },
+ "withOptionList": {
+  "weights": {
+   "seen_text": [
+    0.274,
+    0.173,
+    2.259,
+    4.407,
+    0,
+    0
+   ],
+   "seen_number": [
+    0.271,
+    0.112,
+    3.003,
+    0,
+    3.228,
+    -1.743
+   ],
+   "listed_text": [
+    0.389,
+    0.204,
+    1.923,
+    4.599,
+    0,
+    3.027
+   ],
+   "listed_number": [
+    0.172,
+    0.107,
+    2.94,
+    0,
+    3.242,
+    0
+   ]
+  },
+  "dev": 65.3,
+  "test": {
+   "messages": 2884,
+   "teams": 17,
+   "byField": {
+    "template": 70,
+    "face": 80.5,
+    "intensity": 82.6,
+    "duration": 90.7
+   },
+   "allFour": 50.3,
+   "allFourTeamMean": 52.4,
+   "shortMessages": {
+    "n": 859,
+    "allFour": 32.9
+   },
+   "teamMinMax": [
+    11.3,
+    100
+   ],
+   "threshold": [
+    {
+     "shownWhenAtLeast": 0,
+     "answered": 100,
+     "right": 81
+    },
+    {
+     "shownWhenAtLeast": 0.5,
+     "answered": 77.8,
+     "right": 90.7
+    },
+    {
+     "shownWhenAtLeast": 0.8,
+     "answered": 55.6,
+     "right": 97
+    },
+    {
+     "shownWhenAtLeast": 0.9,
+     "answered": 44.5,
+     "right": 98.6
+    }
+   ],
+   "wholeMessageSure": {
+    "share": 12.9,
+    "right": 93
+   },
+   "calibration": [
+    {
+     "said": 17.3,
+     "right": 16.5,
+     "n": 206
+    },
+    {
+     "said": 25.4,
+     "right": 36.4,
+     "n": 546
+    },
+    {
+     "said": 35.1,
+     "right": 51,
+     "n": 606
+    },
+    {
+     "said": 45.6,
+     "right": 47.8,
+     "n": 970
+    },
+    {
+     "said": 54.6,
+     "right": 63.6,
+     "n": 902
+    },
+    {
+     "said": 64.9,
+     "right": 72.7,
+     "n": 824
+    },
+    {
+     "said": 75.2,
+     "right": 86.1,
+     "n": 886
+    },
+    {
+     "said": 85.4,
+     "right": 90.6,
+     "n": 1291
+    },
+    {
+     "said": 97.1,
+     "right": 98.5,
+     "n": 5305
+    }
+   ]
+  }
+ }
+}
